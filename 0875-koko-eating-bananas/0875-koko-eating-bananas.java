@@ -1,8 +1,8 @@
 class Solution {
     boolean possible(int[] piles, int h, int hour){
-        int count = 0;
+        long count = 0;
         for(int pile : piles){
-            count += Math.ceil(pile*1.0/hour);
+            count += (pile + hour -1)/hour;
         }
         return count <= h;
     }
@@ -15,7 +15,7 @@ class Solution {
             }
         }
         while(low <= high){
-            int mid = (low + high)/2;
+            int mid = low + (high - low) / 2;
             if(possible(piles, h, mid)){
                 ans = mid;
                 high = mid -1;
