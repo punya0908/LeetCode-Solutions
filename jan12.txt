@@ -1,1 +1,2 @@
 Solution for Jan 12 
+LeetCode solution added on Jan 12 
