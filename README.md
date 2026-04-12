@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1046-last-stone-weight](https://github.com/punya0908/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/punya0908/LeetCode-Solutions/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/punya0908/LeetCode-Solutions/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
+| [1626-best-team-with-no-conflicts](https://github.com/punya0908/LeetCode-Solutions/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/punya0908/LeetCode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/punya0908/LeetCode-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/punya0908/LeetCode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
@@ -95,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/punya0908/LeetCode-Solutions/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
+| [1626-best-team-with-no-conflicts](https://github.com/punya0908/LeetCode-Solutions/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/punya0908/LeetCode-Solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [2573-find-the-string-with-lcp](https://github.com/punya0908/LeetCode-Solutions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/punya0908/LeetCode-Solutions/tree/main/3129-find-all-possible-stable-binary-arrays-i/) | Medium |
@@ -155,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/punya0908/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/punya0908/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1626-best-team-with-no-conflicts](https://github.com/punya0908/LeetCode-Solutions/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/punya0908/LeetCode-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/punya0908/LeetCode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [2607-make-k-subarray-sums-equal](https://github.com/punya0908/LeetCode-Solutions/tree/main/2607-make-k-subarray-sums-equal/) | Medium |
