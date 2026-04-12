@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/punya0908/LeetCode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/punya0908/LeetCode-Solutions/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/punya0908/LeetCode-Solutions/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/punya0908/LeetCode-Solutions/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2573-find-the-string-with-lcp](https://github.com/punya0908/LeetCode-Solutions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2607-make-k-subarray-sums-equal](https://github.com/punya0908/LeetCode-Solutions/tree/main/2607-make-k-subarray-sums-equal/) | Medium |
 | [2751-robot-collisions](https://github.com/punya0908/LeetCode-Solutions/tree/main/2751-robot-collisions/) | Hard |
@@ -141,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1009-complement-of-base-10-integer](https://github.com/punya0908/LeetCode-Solutions/tree/main/1009-complement-of-base-10-integer/) | Easy |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/punya0908/LeetCode-Solutions/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
