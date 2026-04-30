@@ -303,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/punya0908/LeetCode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/punya0908/LeetCode-Solutions/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0547-number-of-provinces](https://github.com/punya0908/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/punya0908/LeetCode-Solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/punya0908/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -313,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/punya0908/LeetCode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/punya0908/LeetCode-Solutions/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0547-number-of-provinces](https://github.com/punya0908/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/punya0908/LeetCode-Solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/punya0908/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
@@ -326,10 +328,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/punya0908/LeetCode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/punya0908/LeetCode-Solutions/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/punya0908/LeetCode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/punya0908/LeetCode-Solutions/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
