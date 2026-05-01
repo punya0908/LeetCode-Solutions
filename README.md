@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/punya0908/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/punya0908/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0396-rotate-function](https://github.com/punya0908/LeetCode-Solutions/tree/main/0396-rotate-function/) | Medium |
 | [0525-contiguous-array](https://github.com/punya0908/LeetCode-Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/punya0908/LeetCode-Solutions/tree/main/0874-walking-robot-simulation/) | Medium |
 | [1046-last-stone-weight](https://github.com/punya0908/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
@@ -122,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0396-rotate-function](https://github.com/punya0908/LeetCode-Solutions/tree/main/0396-rotate-function/) | Medium |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/punya0908/LeetCode-Solutions/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1626-best-team-with-no-conflicts](https://github.com/punya0908/LeetCode-Solutions/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/punya0908/LeetCode-Solutions/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
@@ -264,6 +266,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0396-rotate-function](https://github.com/punya0908/LeetCode-Solutions/tree/main/0396-rotate-function/) | Medium |
 | [1622-fancy-sequence](https://github.com/punya0908/LeetCode-Solutions/tree/main/1622-fancy-sequence/) | Hard |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/punya0908/LeetCode-Solutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/punya0908/LeetCode-Solutions/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
