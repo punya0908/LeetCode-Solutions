@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0525-contiguous-array](https://github.com/punya0908/LeetCode-Solutions/tree/main/0525-contiguous-array/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/punya0908/LeetCode-Solutions/tree/main/0874-walking-robot-simulation/) | Medium |
 | [1046-last-stone-weight](https://github.com/punya0908/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
+| [1288-remove-covered-intervals](https://github.com/punya0908/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/punya0908/LeetCode-Solutions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1306-jump-game-iii](https://github.com/punya0908/LeetCode-Solutions/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/punya0908/LeetCode-Solutions/tree/main/1345-jump-game-iv/) | Hard |
@@ -322,6 +323,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/punya0908/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/punya0908/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1288-remove-covered-intervals](https://github.com/punya0908/LeetCode-Solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1626-best-team-with-no-conflicts](https://github.com/punya0908/LeetCode-Solutions/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/punya0908/LeetCode-Solutions/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/punya0908/LeetCode-Solutions/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
