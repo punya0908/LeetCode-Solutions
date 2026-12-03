@@ -739,6 +739,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/punya0908/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/punya0908/LeetCode-Solutions/tree/main/0684-redundant-connection/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/punya0908/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/punya0908/LeetCode-Solutions/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/punya0908/LeetCode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/punya0908/LeetCode-Solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -907,6 +908,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/punya0908/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/punya0908/LeetCode-Solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/punya0908/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/punya0908/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/punya0908/LeetCode-Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/punya0908/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/punya0908/LeetCode-Solutions/tree/main/1306-jump-game-iii/) | Medium |
@@ -933,6 +935,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0684-redundant-connection](https://github.com/punya0908/LeetCode-Solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/punya0908/LeetCode-Solutions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/punya0908/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/punya0908/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/punya0908/LeetCode-Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/punya0908/LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/punya0908/LeetCode-Solutions/tree/main/1306-jump-game-iii/) | Medium |
@@ -1015,6 +1018,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/punya0908/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/punya0908/LeetCode-Solutions/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -1131,4 +1135,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/punya0908/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/punya0908/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
